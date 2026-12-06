@@ -10,6 +10,8 @@ const posts = defineCollection({
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     draft: z.boolean().default(false),
+    // If set, the post links straight to this URL (e.g. a standalone page in public/labs/).
+    href: z.string().optional(),
   }),
 });
 

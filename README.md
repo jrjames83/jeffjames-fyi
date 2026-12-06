@@ -13,7 +13,9 @@ Astro static site, deployed to Cloudflare Pages on every push to `main`.
   draft: false   # optional; true hides the post
   ---
   ```
-  The post is served at `/posts/<slug>/`.
+  The post is served at `/posts/<slug>/`. To list a standalone page instead,
+  add `href: /labs/<name>/` and leave the body empty; the listing and RSS link
+  straight to that page.
 - Standalone HTML (exported Claude artifacts, interactive charts): put the file at
   `public/labs/<name>/index.html`. It is served unchanged at `/labs/<name>/`.
   Link to it from a post, or embed it in an `.mdx` post with

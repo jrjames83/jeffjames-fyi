@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://jeffjames.fyi',
-  integrations: [mdx(), sitemap()],
+  integrations: [mdx(), sitemap({ customPages: ['https://jeffjames.fyi/labs/investigation-001/'] })],
   markdown: {
     shikiConfig: { theme: 'github-light' },
   },
