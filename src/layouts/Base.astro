@@ -21,6 +21,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_TITLE} />
+    <meta property="og:image" content="https://jeffjames.fyi/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
     <div class="wrap">
