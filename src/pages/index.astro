@@ -7,7 +7,8 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
 const fmt = (d: Date) => d.toISOString().slice(0, 10);
 ---
 <Base>
-  <p>Independent evaluations of legal AI systems and the LLM judges that grade them.</p>
+  <p>Research notes and results on AI systems and the LLM judges that grade them, by a hands-on engineering leader.</p>
+  <p class="sub">New posts: <a href="/rss.xml">subscribe via RSS</a>.</p>
   <h2>Writing</h2>
   <ul class="posts">
     {posts.map((p) => (

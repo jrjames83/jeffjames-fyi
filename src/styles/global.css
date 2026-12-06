@@ -50,3 +50,4 @@ ul.posts time { color: var(--muted); font-family: system-ui, sans-serif; font-si
 footer.site { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.8rem; }
 footer.site a { color: var(--muted); }
 .embed { width: 100%; border: 1px solid var(--rule); border-radius: 4px; }
+.sub { color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.85rem; }
