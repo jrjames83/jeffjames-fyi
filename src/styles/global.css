@@ -1,0 +1,52 @@
+:root {
+  --text: #1a1a1a;
+  --muted: #666;
+  --rule: #e5e5e5;
+  --link: #1d4ed8;
+  --bg: #fff;
+  --code-bg: #f6f6f6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e6e6e6;
+    --muted: #999;
+    --rule: #333;
+    --link: #8ab4f8;
+    --bg: #111;
+    --code-bg: #1c1c1c;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: 18px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Charter, 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, serif;
+  line-height: 1.6;
+}
+.wrap { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+header.site { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3rem; font-family: system-ui, sans-serif; font-size: 0.9rem; }
+header.site a.name { font-weight: 600; color: var(--text); text-decoration: none; }
+header.site nav a { margin-left: 1rem; color: var(--muted); text-decoration: none; }
+header.site nav a:hover { color: var(--text); }
+a { color: var(--link); }
+h1, h2, h3 { line-height: 1.25; }
+h1 { font-size: 1.8rem; margin: 0 0 0.25rem; }
+h2 { font-size: 1.3rem; margin-top: 2.25rem; }
+h3 { font-size: 1.1rem; margin-top: 1.75rem; }
+.meta { color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.85rem; margin-bottom: 2rem; }
+img, video, iframe { max-width: 100%; }
+pre { background: var(--code-bg); padding: 1rem; overflow-x: auto; font-size: 0.8rem; border-radius: 4px; }
+code { font-size: 0.85em; }
+:not(pre) > code { background: var(--code-bg); padding: 0.1em 0.3em; border-radius: 3px; }
+blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--rule); color: var(--muted); }
+table { border-collapse: collapse; width: 100%; font-size: 0.85rem; font-family: system-ui, sans-serif; margin: 1.5rem 0; }
+th, td { border-bottom: 1px solid var(--rule); padding: 0.4rem 0.5rem; text-align: left; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
+ul.posts { list-style: none; padding: 0; }
+ul.posts li { display: flex; gap: 1rem; margin-bottom: 0.6rem; }
+ul.posts time { color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.85rem; min-width: 6.5rem; padding-top: 0.15rem; }
+footer.site { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-family: system-ui, sans-serif; font-size: 0.8rem; }
+footer.site a { color: var(--muted); }
+.embed { width: 100%; border: 1px solid var(--rule); border-radius: 4px; }
